@@ -13,6 +13,7 @@ int main()
         arr[i] = a;
     }
     bool flag = true;
+    bool FLAG = true;
     for (int i = 0; i < n; i++)
     {
         if (flag)
@@ -21,16 +22,26 @@ int main()
             {
                 if (k <= arr[i]) 
                 {
-                    cout << k;
-                    flag = false;
+                    if (FLAG)
+                    {
+                        cout << k;
+                        flag = false;
+                        FLAG = false;
+                    }
+                    else cout << ' ' << k;
                 }
             }
             else
             {
                 if (k <= arr[i] && k >= arr[i-1]) 
                 {
-                    cout << k;
-                    flag = false;
+                    if (FLAG)
+                    {
+                        cout << k;
+                        flag = false;
+                        FLAG = false;
+                    }
+                    else cout << ' ' << k;
                 }
             }
         }
