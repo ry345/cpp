@@ -1,11 +1,12 @@
 #include <iostream>
+#include <vector>
 using namespace std;
 
 int main()
 {
     int n;
     cin >> n;
-    int arr[1000001] = {0};
+    vector <int> arr(1000001, 0);
     for (int i = 0; i < n; i++)
     {
         int a; 
