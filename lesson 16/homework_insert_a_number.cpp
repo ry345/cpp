@@ -45,6 +45,11 @@ int main()
                 }
             }
         }
-        cout << arr[i];
+        if (FLAG)
+        {
+            cout << arr[i];
+            FLAG = false;
+        }
+        else cout << ' ' << arr[i];
     }
 }
