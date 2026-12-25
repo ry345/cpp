@@ -45,5 +45,5 @@ int main()
         number2 *= 10;
         number2 += copy[i];
     }
-    cout << copy - mobby;
+    cout << number2 - number;
 }
