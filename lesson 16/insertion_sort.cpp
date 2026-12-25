@@ -23,7 +23,7 @@ int main()
     {
         int key = numbers[i];
         int j = i-1;
-        while (key < numbers[j] && j >= 0)
+        while (j >= 0 && key < numbers[j])
         {
             numbers[j + 1] = numbers[j];
             j--;
