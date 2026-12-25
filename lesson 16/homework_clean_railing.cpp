@@ -10,6 +10,21 @@ int main()
     {
         int a, b;
         cin >> a >> b;
-        for ()
+        for (int j = a; j <= b; i++)
+        {
+            if (arr[j] == 0)
+            {
+                arr[j] = 1;
+            }
+        }
     }
+    int count = 0;
+    for (int i = 1; i <= n; i++)
+    {
+        if (arr[i] == 1)
+        {
+            count++;
+        }
+    }
+    cout << count;
 }
