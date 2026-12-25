@@ -17,16 +17,16 @@ int main()
         {
             for (int k = 2; k < 10; k++)
             {
-                //if (i < j && j < k)
-                //{
-                int a = arr[i];
-                int b = arr[j];
-                int c = arr[k];
-                if (a + b > c && b + c > a && c + a > b)
+                if (i < j && j < k)
                 {
-                    count++;
+                    int a = arr[i];
+                    int b = arr[j];
+                    int c = arr[k];
+                    if (a + b > c && b + c > a && c + a > b)
+                    {
+                        count++;
+                    }
                 }
-                //}
             }
         }
     }
