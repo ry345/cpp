@@ -10,7 +10,7 @@ int main()
     {
         int a, b;
         cin >> a >> b;
-        for (int j = a; j <= b; i++)
+        for (int j = a; j <= b; j++)
         {
             if (arr[j] == 0)
             {
