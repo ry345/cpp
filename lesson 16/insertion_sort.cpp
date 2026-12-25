@@ -8,13 +8,6 @@ using namespace std;
 int main()
 {
     vector <int> numbers;
-    vector <string> validstrings = {"big to small", "small to big", "largest to smallest", "smallest to largest", "increasing", "decreasing"};
-    string status;
-    do
-    {
-        cin >> status;
-    }
-    while (find(validstrings.begin(), validstrings.end(), status) == end(validstrings));
     while (true)
     {
         int number;
@@ -30,6 +23,11 @@ int main()
     {
         int key = numbers[i];
         int j = i-1;
-        while (numbers)
+        while (key < numbers[j] && j >= 0)
+        {
+            numbers[j + 1] = numbers[j];
+            j--;
+        }
+        numbers[j + 1] = key;
     }
 }
