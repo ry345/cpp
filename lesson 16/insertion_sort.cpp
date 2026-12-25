@@ -14,7 +14,7 @@ int main()
     {
         cin >> status;
     }
-    while (!(find(validstrings.begin(), validstrings.end(), status) != end(validstrings)));
+    while (find(validstrings.begin(), validstrings.end(), status) == end(validstrings));
     while (true)
     {
         int number;
