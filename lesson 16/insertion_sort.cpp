@@ -15,4 +15,10 @@ int main()
         }
         numbers.push_back(number);
     }
+    int size = numbers.size();
+    for (int i = 1; i < size; i++)
+    {
+        int key = numbers
+        int j = i-1;
+    }
 }
