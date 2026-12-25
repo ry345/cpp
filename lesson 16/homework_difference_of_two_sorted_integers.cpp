@@ -33,4 +33,16 @@ int main()
         
         copy[j+1] = key;
     }
+    int number = 0;
+    for (int i = mobby.size()-1; i >= 0; i--)
+    {
+        number *= 10;
+        number += mobby[i];
+    }
+    int number2 = 0;
+    for (int i = copy.size()-1; i >= 0; i--)
+    {
+        number2 *= 10;
+        number2 += copy[i];
+    }
 }
