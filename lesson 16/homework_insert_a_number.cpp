@@ -19,7 +19,7 @@ int main()
         {
             if (i == 0)
             {
-                if (k < arr[i]) 
+                if (k <= arr[i]) 
                 {
                     cout << k;
                     flag = false;
@@ -27,7 +27,7 @@ int main()
             }
             else
             {
-                if (k < arr[i] && k > arr[i-1]) 
+                if (k <= arr[i] && k >= arr[i-1]) 
                 {
                     cout << k;
                     flag = false;
