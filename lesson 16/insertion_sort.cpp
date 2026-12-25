@@ -30,4 +30,8 @@ int main()
         }
         numbers[j + 1] = key;
     }
+    for (int i: numbers)
+    {
+        cout << i << ' ';
+    }
 }
